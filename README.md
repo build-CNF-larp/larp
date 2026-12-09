@@ -16,7 +16,7 @@ developer or publisher.
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [larp-Windows-x64.7z](../../releases) | Run installer → launch larp |
+| **Windows x64** | [larp-CNF-x64.7z](../../releases) | Run installer → launch larp |
 | **Linux x64** | [larp-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 
 AMD Radeon users use the latest **`-amd`** pre-release such as `v1.1.11-amd`.
